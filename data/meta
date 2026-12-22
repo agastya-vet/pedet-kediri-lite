@@ -1,0 +1,15 @@
+{
+  "app_name": "PEDET KEDIRI Lite",
+  "instansi": "Dinas Ketahanan Pangan dan Peternakan Kabupaten Kediri",
+  "mode": "demo_publik",
+  "versi_data": "2026-12-22",
+  "terakhir_update": "22 Desember 2026",
+  "disclaimer": "Data yang ditampilkan adalah data dummy (agregat simulasi) selaras format iSIKHNAS untuk keperluan demo publik dan tidak memuat data peternak/PII.",
+  "ringkasan_kpi": {
+    "total_kasus_up": 148,
+    "total_unit_nkv": 26,
+    "total_populasi_ternak": 184320,
+    "jumlah_puskeswan": 4,
+    "jumlah_rph": 2
+  }
+}
