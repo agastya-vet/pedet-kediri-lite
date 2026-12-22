@@ -1,138 +1,3089 @@
 {
-  "periode": "Desember 2026",
-  "satuan": "ekor / laporan",
+  "periode": "Januari – Desember 2026",
+  "sumber": "dummy_kasus_pedet_kediri_2026_real_desa.csv",
+  "total_laporan": 350,
+  "total_sakit": 969,
+  "total_mati": 80,
   "data_kecamatan": [
     {
-      "kode_kecamatan": "350618",
-      "nama_kecamatan": "Pare",
+      "kode_kecamatan": "350614",
+      "nama_kecamatan": "Badas",
       "wilayah_puskeswan": "Puskeswan Pare",
-      "kasus_up": 28,
-      "rincian_up": {
-        "gangguan_pencernaan": 11,
-        "gangguan_reproduksi": 7,
-        "infeksi_saluran_nafas": 6,
-        "lainnya": 4
+      "total_desa": 8,
+      "desa_ada_kasus": 6,
+      "desa_nihil": 2,
+      "kasus_up": 10,
+      "laporan_u": 5,
+      "laporan_p": 5,
+      "total_sakit": 24,
+      "total_mati": 2,
+      "rincian_penyakit": {
+        "Lumpy Skin Disease (LSD)": 3,
+        "Ascariasis / Cacingan": 2,
+        "Penyakit Mulut dan Kuku (PMK)": 2,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Mastitis": 1,
+        "Orf / Ecthyma Contagiosa": 1
       },
-      "unit_nkv": 8,
-      "populasi_ternak": {
-        "sapi_potong": 14200,
-        "sapi_perah": 1150,
-        "kambing_domba": 9800,
-        "unggas": 45000
+      "rincian_spesies": {
+        "Sapi Potong": 6,
+        "Kucing": 2,
+        "Kambing": 1,
+        "Sapi Perah": 1
+      },
+      "kasus_desa": {
+        "Badas": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 5,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Blaru": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 5,
+          "mati": 1,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Canggu": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Krecek": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Lamong": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Sekoto": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        }
       }
     },
     {
-      "kode_kecamatan": "350612",
-      "nama_kecamatan": "Purwoasri",
-      "wilayah_puskeswan": "Puskeswan Purwoasri",
-      "kasus_up": 19,
-      "rincian_up": {
-        "gangguan_pencernaan": 8,
-        "gangguan_reproduksi": 5,
-        "infeksi_saluran_nafas": 4,
-        "lainnya": 2
-      },
-      "unit_nkv": 4,
-      "populasi_ternak": {
-        "sapi_potong": 11400,
-        "sapi_perah": 320,
-        "kambing_domba": 7600,
-        "unggas": 31000
-      }
-    },
-    {
-      "kode_kecamatan": "350616",
-      "nama_kecamatan": "Tarokan",
+      "kode_kecamatan": "350621",
+      "nama_kecamatan": "Banyakan",
       "wilayah_puskeswan": "Puskeswan Tarokan",
-      "kasus_up": 16,
-      "rincian_up": {
-        "gangguan_pencernaan": 6,
-        "gangguan_reproduksi": 4,
-        "infeksi_saluran_nafas": 4,
-        "lainnya": 2
+      "total_desa": 9,
+      "desa_ada_kasus": 6,
+      "desa_nihil": 3,
+      "kasus_up": 7,
+      "laporan_u": 4,
+      "laporan_p": 3,
+      "total_sakit": 20,
+      "total_mati": 0,
+      "rincian_penyakit": {
+        "Ascariasis / Cacingan": 1,
+        "Avian Influenza (AI)": 1,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Lumpy Skin Disease (LSD)": 1,
+        "Newcastle Disease (ND)": 1,
+        "Orf / Ecthyma Contagiosa": 1,
+        "Penyakit Mulut dan Kuku (PMK)": 1
       },
-      "unit_nkv": 3,
-      "populasi_ternak": {
-        "sapi_potong": 9850,
-        "sapi_perah": 180,
-        "kambing_domba": 6400,
-        "unggas": 22500
+      "rincian_spesies": {
+        "Sapi Potong": 3,
+        "Ayam Buras": 1,
+        "Ayam Pedaging": 1,
+        "Kambing": 1,
+        "Kucing": 1
+      },
+      "kasus_desa": {
+        "Jabon": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Maron": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Newcastle Disease (ND)",
+          "spesies_utama": "Ayam Pedaging",
+          "daftar_penyakit": [
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Ngablak": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Parang": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 8,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        },
+        "Sendang": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Tiron": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350620",
+      "nama_kecamatan": "Gampengrejo",
+      "wilayah_puskeswan": "Puskeswan Tarokan",
+      "total_desa": 11,
+      "desa_ada_kasus": 4,
+      "desa_nihil": 7,
+      "kasus_up": 4,
+      "laporan_u": 2,
+      "laporan_p": 2,
+      "total_sakit": 6,
+      "total_mati": 2,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 2,
+        "Mastitis": 1,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 2,
+        "Kambing": 1,
+        "Sapi Perah": 1
+      },
+      "kasus_desa": {
+        "Gampeng": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Ngebrak": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Putih": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Turus": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 1,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350622",
+      "nama_kecamatan": "Grogol",
+      "wilayah_puskeswan": "Puskeswan Tarokan",
+      "total_desa": 9,
+      "desa_ada_kasus": 4,
+      "desa_nihil": 5,
+      "kasus_up": 4,
+      "laporan_u": 2,
+      "laporan_p": 2,
+      "total_sakit": 13,
+      "total_mati": 1,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 2,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Newcastle Disease (ND)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 3,
+        "Ayam Pedaging": 1
+      },
+      "kasus_desa": {
+        "Bakalan": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Cerme": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Gambyok": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Newcastle Disease (ND)",
+          "spesies_utama": "Ayam Pedaging",
+          "daftar_penyakit": [
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Grogol": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350610",
+      "nama_kecamatan": "Gurah",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "total_desa": 21,
+      "desa_ada_kasus": 15,
+      "desa_nihil": 6,
+      "kasus_up": 34,
+      "laporan_u": 20,
+      "laporan_p": 14,
+      "total_sakit": 93,
+      "total_mati": 7,
+      "rincian_penyakit": {
+        "Bovine Ephemeral Fever (BEF)": 8,
+        "Penyakit Mulut dan Kuku (PMK)": 7,
+        "Ascariasis / Cacingan": 5,
+        "Lumpy Skin Disease (LSD)": 4,
+        "Orf / Ecthyma Contagiosa": 4,
+        "Avian Influenza (AI)": 3,
+        "Mastitis": 2,
+        "Newcastle Disease (ND)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 19,
+        "Kucing": 5,
+        "Kambing": 4,
+        "Ayam Buras": 3,
+        "Sapi Perah": 2,
+        "Ayam Pedaging": 1
+      },
+      "kasus_desa": {
+        "Bangkok": {
+          "laporan": 4,
+          "u": 2,
+          "p": 2,
+          "sakit": 10,
+          "mati": 2,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Besuk": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Blimbing": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Lumpy Skin Disease (LSD)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Bogem": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Gabru": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 13,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Gayam": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Gempolan": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Gurah": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Kerkep": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kranggan": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Ngasem": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Sukorejo": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 3,
+          "mati": 1,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Tiru Lor": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Newcastle Disease (ND)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Turus": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 14,
+          "mati": 3,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Mastitis"
+          ]
+        },
+        "Wonojoyo": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350613",
+      "nama_kecamatan": "Kandangan",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "total_desa": 12,
+      "desa_ada_kasus": 4,
+      "desa_nihil": 8,
+      "kasus_up": 4,
+      "laporan_u": 1,
+      "laporan_p": 3,
+      "total_sakit": 10,
+      "total_mati": 4,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 2,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Lumpy Skin Disease (LSD)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 4
+      },
+      "kasus_desa": {
+        "Bukur": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 2,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kemiri": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Medowo": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 2,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Mlancu": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
       }
     },
     {
       "kode_kecamatan": "350606",
       "nama_kecamatan": "Kandat",
       "wilayah_puskeswan": "Puskeswan Kandat",
-      "kasus_up": 21,
-      "rincian_up": {
-        "gangguan_pencernaan": 9,
-        "gangguan_reproduksi": 6,
-        "infeksi_saluran_nafas": 3,
-        "lainnya": 3
+      "total_desa": 12,
+      "desa_ada_kasus": 8,
+      "desa_nihil": 4,
+      "kasus_up": 27,
+      "laporan_u": 16,
+      "laporan_p": 11,
+      "total_sakit": 77,
+      "total_mati": 8,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 8,
+        "Ascariasis / Cacingan": 4,
+        "Bovine Ephemeral Fever (BEF)": 3,
+        "Mastitis": 3,
+        "Newcastle Disease (ND)": 3,
+        "Bloat / Timpani": 2,
+        "Lumpy Skin Disease (LSD)": 2,
+        "Avian Influenza (AI)": 1,
+        "Orf / Ecthyma Contagiosa": 1
       },
-      "unit_nkv": 3,
-      "populasi_ternak": {
-        "sapi_potong": 12300,
-        "sapi_perah": 290,
-        "kambing_domba": 8100,
-        "unggas": 28400
-      }
-    },
-    {
-      "kode_kecamatan": "350609",
-      "nama_kecamatan": "Wates",
-      "wilayah_puskeswan": "Puskeswan Kandat",
-      "kasus_up": 24,
-      "rincian_up": {
-        "gangguan_pencernaan": 10,
-        "gangguan_reproduksi": 6,
-        "infeksi_saluran_nafas": 5,
-        "lainnya": 3
+      "rincian_spesies": {
+        "Sapi Potong": 13,
+        "Kucing": 4,
+        "Ayam Pedaging": 3,
+        "Kambing": 3,
+        "Sapi Perah": 3,
+        "Ayam Buras": 1
       },
-      "unit_nkv": 5,
-      "populasi_ternak": {
-        "sapi_potong": 15600,
-        "sapi_perah": 1420,
-        "kambing_domba": 10200,
-        "unggas": 38000
+      "kasus_desa": {
+        "Blabak": {
+          "laporan": 3,
+          "u": 3,
+          "p": 0,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bloat / Timpani"
+          ]
+        },
+        "Cendono": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 9,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kandat": {
+          "laporan": 4,
+          "u": 2,
+          "p": 2,
+          "sakit": 11,
+          "mati": 2,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Orf / Ecthyma Contagiosa",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Ngletih": {
+          "laporan": 4,
+          "u": 3,
+          "p": 1,
+          "sakit": 8,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Ngreco": {
+          "laporan": 4,
+          "u": 4,
+          "p": 0,
+          "sakit": 16,
+          "mati": 1,
+          "penyakit_utama": "Newcastle Disease (ND)",
+          "spesies_utama": "Ayam Pedaging",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bovine Ephemeral Fever (BEF)",
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Pule": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 7,
+          "mati": 1,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bloat / Timpani",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Selosari": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 5,
+          "mati": 2,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Avian Influenza (AI)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Tegalan": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 15,
+          "mati": 1,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Newcastle Disease (ND)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
       }
     },
     {
       "kode_kecamatan": "350619",
+      "nama_kecamatan": "Kayen Kidul",
+      "wilayah_puskeswan": "Puskeswan Purwoasri",
+      "total_desa": 12,
+      "desa_ada_kasus": 5,
+      "desa_nihil": 7,
+      "kasus_up": 5,
+      "laporan_u": 1,
+      "laporan_p": 4,
+      "total_sakit": 6,
+      "total_mati": 0,
+      "rincian_penyakit": {
+        "Avian Influenza (AI)": 2,
+        "Lumpy Skin Disease (LSD)": 2,
+        "Bovine Ephemeral Fever (BEF)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 3,
+        "Ayam Buras": 2
+      },
+      "kasus_desa": {
+        "Baye": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Jambu": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Mukuh": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Sekaran": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Senden": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350612",
       "nama_kecamatan": "Kepung",
       "wilayah_puskeswan": "Puskeswan Pare",
-      "kasus_up": 22,
-      "rincian_up": {
-        "gangguan_pencernaan": 7,
-        "gangguan_reproduksi": 8,
-        "infeksi_saluran_nafas": 4,
-        "lainnya": 3
+      "total_desa": 10,
+      "desa_ada_kasus": 7,
+      "desa_nihil": 3,
+      "kasus_up": 16,
+      "laporan_u": 9,
+      "laporan_p": 7,
+      "total_sakit": 39,
+      "total_mati": 3,
+      "rincian_penyakit": {
+        "Bovine Ephemeral Fever (BEF)": 4,
+        "Lumpy Skin Disease (LSD)": 4,
+        "Ascariasis / Cacingan": 3,
+        "Avian Influenza (AI)": 3,
+        "Mastitis": 1,
+        "Newcastle Disease (ND)": 1
       },
-      "unit_nkv": 2,
-      "populasi_ternak": {
-        "sapi_potong": 13900,
-        "sapi_perah": 980,
-        "kambing_domba": 8900,
-        "unggas": 19500
+      "rincian_spesies": {
+        "Sapi Potong": 8,
+        "Ayam Buras": 3,
+        "Kucing": 3,
+        "Ayam Pedaging": 1,
+        "Sapi Perah": 1
+      },
+      "kasus_desa": {
+        "Besowo": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Mastitis"
+          ]
+        },
+        "Brumbung": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Keling": {
+          "laporan": 3,
+          "u": 3,
+          "p": 0,
+          "sakit": 8,
+          "mati": 2,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Kencong": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 6,
+          "mati": 1,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Kepung": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Krenceng": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Siman": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Avian Influenza (AI)",
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        }
       }
     },
     {
       "kode_kecamatan": "350604",
+      "nama_kecamatan": "Kras",
+      "wilayah_puskeswan": "Puskeswan Kandat",
+      "total_desa": 16,
+      "desa_ada_kasus": 6,
+      "desa_nihil": 10,
+      "kasus_up": 6,
+      "laporan_u": 3,
+      "laporan_p": 3,
+      "total_sakit": 8,
+      "total_mati": 0,
+      "rincian_penyakit": {
+        "Orf / Ecthyma Contagiosa": 2,
+        "Avian Influenza (AI)": 1,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Lumpy Skin Disease (LSD)": 1,
+        "Penyakit Mulut dan Kuku (PMK)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 3,
+        "Kambing": 2,
+        "Ayam Buras": 1
+      },
+      "kasus_desa": {
+        "Bleber": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Butuh": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Jabang": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Jambean": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Kras": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Pelas": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350615",
+      "nama_kecamatan": "Kunjang",
+      "wilayah_puskeswan": "Puskeswan Purwoasri",
+      "total_desa": 12,
+      "desa_ada_kasus": 4,
+      "desa_nihil": 8,
+      "kasus_up": 4,
+      "laporan_u": 2,
+      "laporan_p": 2,
+      "total_sakit": 10,
+      "total_mati": 0,
+      "rincian_penyakit": {
+        "Ascariasis / Cacingan": 1,
+        "Lumpy Skin Disease (LSD)": 1,
+        "Orf / Ecthyma Contagiosa": 1,
+        "Penyakit Mulut dan Kuku (PMK)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 2,
+        "Kambing": 1,
+        "Kucing": 1
+      },
+      "kasus_desa": {
+        "Kapas": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Kapi": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kuwik": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        },
+        "Pakis": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350601",
+      "nama_kecamatan": "Mojo",
+      "wilayah_puskeswan": "Puskeswan Tarokan",
+      "total_desa": 20,
+      "desa_ada_kasus": 4,
+      "desa_nihil": 16,
+      "kasus_up": 4,
+      "laporan_u": 1,
+      "laporan_p": 3,
+      "total_sakit": 7,
+      "total_mati": 1,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 2,
+        "Lumpy Skin Disease (LSD)": 1,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 3,
+        "Kambing": 1
+      },
+      "kasus_desa": {
+        "Jugo": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Mlati": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 1,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Mojo": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Ngadi": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350603",
       "nama_kecamatan": "Ngadiluwih",
       "wilayah_puskeswan": "Puskeswan Kandat",
-      "kasus_up": 18,
-      "rincian_up": {
-        "gangguan_pencernaan": 8,
-        "gangguan_reproduksi": 4,
-        "infeksi_saluran_nafas": 3,
-        "lainnya": 3
+      "total_desa": 16,
+      "desa_ada_kasus": 11,
+      "desa_nihil": 5,
+      "kasus_up": 13,
+      "laporan_u": 2,
+      "laporan_p": 11,
+      "total_sakit": 57,
+      "total_mati": 8,
+      "rincian_penyakit": {
+        "Avian Influenza (AI)": 4,
+        "Penyakit Mulut dan Kuku (PMK)": 4,
+        "Lumpy Skin Disease (LSD)": 3,
+        "Bloat / Timpani": 1,
+        "Bovine Ephemeral Fever (BEF)": 1
       },
-      "unit_nkv": 1,
-      "populasi_ternak": {
-        "sapi_potong": 8700,
-        "sapi_perah": 150,
-        "kambing_domba": 5300,
-        "unggas": 16800
+      "rincian_spesies": {
+        "Sapi Potong": 8,
+        "Ayam Buras": 4,
+        "Kambing": 1
+      },
+      "kasus_desa": {
+        "Badal": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Banggle": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Banjarejo": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Bedug": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Branggahan": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Dukuh": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 5,
+          "mati": 1,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Rembang": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 12,
+          "mati": 1,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Seketi": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Slumbung": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 8,
+          "mati": 1,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bloat / Timpani"
+          ]
+        },
+        "Tales": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Wonorejo": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 12,
+          "mati": 3,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350608",
+      "nama_kecamatan": "Ngancar",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "total_desa": 10,
+      "desa_ada_kasus": 7,
+      "desa_nihil": 3,
+      "kasus_up": 22,
+      "laporan_u": 9,
+      "laporan_p": 13,
+      "total_sakit": 49,
+      "total_mati": 3,
+      "rincian_penyakit": {
+        "Lumpy Skin Disease (LSD)": 6,
+        "Avian Influenza (AI)": 4,
+        "Mastitis": 4,
+        "Bovine Ephemeral Fever (BEF)": 3,
+        "Penyakit Mulut dan Kuku (PMK)": 3,
+        "Newcastle Disease (ND)": 1,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 12,
+        "Ayam Buras": 4,
+        "Sapi Perah": 4,
+        "Ayam Pedaging": 1,
+        "Kambing": 1
+      },
+      "kasus_desa": {
+        "Babadan": {
+          "laporan": 3,
+          "u": 0,
+          "p": 3,
+          "sakit": 15,
+          "mati": 2,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Bedali": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Mastitis"
+          ]
+        },
+        "Jagul": {
+          "laporan": 4,
+          "u": 1,
+          "p": 3,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Bovine Ephemeral Fever (BEF)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kunjang": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 7,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Bovine Ephemeral Fever (BEF)",
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Manggis": {
+          "laporan": 3,
+          "u": 0,
+          "p": 3,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Ngancar": {
+          "laporan": 3,
+          "u": 3,
+          "p": 0,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Sempu": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 8,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350620",
+      "nama_kecamatan": "Ngasem",
+      "wilayah_puskeswan": "Puskeswan Tarokan",
+      "total_desa": 12,
+      "desa_ada_kasus": 8,
+      "desa_nihil": 4,
+      "kasus_up": 15,
+      "laporan_u": 7,
+      "laporan_p": 8,
+      "total_sakit": 44,
+      "total_mati": 5,
+      "rincian_penyakit": {
+        "Avian Influenza (AI)": 4,
+        "Bloat / Timpani": 2,
+        "Lumpy Skin Disease (LSD)": 2,
+        "Mastitis": 2,
+        "Penyakit Mulut dan Kuku (PMK)": 2,
+        "Ascariasis / Cacingan": 1,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 5,
+        "Ayam Buras": 4,
+        "Kambing": 3,
+        "Sapi Perah": 2,
+        "Kucing": 1
+      },
+      "kasus_desa": {
+        "Doko": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 1,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kwadungan": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Nambaan": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Ngasem": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 7,
+          "mati": 2,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Bloat / Timpani"
+          ]
+        },
+        "Paron": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Sukorejo": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Sumberejo": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bloat / Timpani"
+          ]
+        },
+        "Tugurejo": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 11,
+          "mati": 1,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Mastitis",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350619",
+      "nama_kecamatan": "Pagu",
+      "wilayah_puskeswan": "Puskeswan Purwoasri",
+      "total_desa": 13,
+      "desa_ada_kasus": 7,
+      "desa_nihil": 6,
+      "kasus_up": 8,
+      "laporan_u": 5,
+      "laporan_p": 3,
+      "total_sakit": 26,
+      "total_mati": 2,
+      "rincian_penyakit": {
+        "Mastitis": 2,
+        "Penyakit Mulut dan Kuku (PMK)": 2,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Lumpy Skin Disease (LSD)": 1,
+        "Newcastle Disease (ND)": 1,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 4,
+        "Sapi Perah": 2,
+        "Ayam Pedaging": 1,
+        "Kambing": 1
+      },
+      "kasus_desa": {
+        "Bendo": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Newcastle Disease (ND)",
+          "spesies_utama": "Ayam Pedaging",
+          "daftar_penyakit": [
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Jagung": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Menang": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Pagu": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Semen": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 8,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis"
+          ]
+        },
+        "Tanjung": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 5,
+          "mati": 1,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Wates": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350618",
+      "nama_kecamatan": "Papar",
+      "wilayah_puskeswan": "Puskeswan Purwoasri",
+      "total_desa": 17,
+      "desa_ada_kasus": 4,
+      "desa_nihil": 13,
+      "kasus_up": 4,
+      "laporan_u": 4,
+      "laporan_p": 0,
+      "total_sakit": 12,
+      "total_mati": 0,
+      "rincian_penyakit": {
+        "Bovine Ephemeral Fever (BEF)": 2,
+        "Ascariasis / Cacingan": 1,
+        "Bloat / Timpani": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 2,
+        "Kambing": 1,
+        "Kucing": 1
+      },
+      "kasus_desa": {
+        "Janti": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Kepuh": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        },
+        "Papar": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Tanon": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bloat / Timpani"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350614",
+      "nama_kecamatan": "Pare",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "total_desa": 10,
+      "desa_ada_kasus": 7,
+      "desa_nihil": 3,
+      "kasus_up": 35,
+      "laporan_u": 21,
+      "laporan_p": 14,
+      "total_sakit": 108,
+      "total_mati": 7,
+      "rincian_penyakit": {
+        "Bovine Ephemeral Fever (BEF)": 9,
+        "Penyakit Mulut dan Kuku (PMK)": 8,
+        "Mastitis": 6,
+        "Ascariasis / Cacingan": 3,
+        "Avian Influenza (AI)": 3,
+        "Lumpy Skin Disease (LSD)": 3,
+        "Bloat / Timpani": 2,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 20,
+        "Sapi Perah": 6,
+        "Ayam Buras": 3,
+        "Kambing": 3,
+        "Kucing": 3
+      },
+      "kasus_desa": {
+        "Bendo": {
+          "laporan": 7,
+          "u": 4,
+          "p": 3,
+          "sakit": 23,
+          "mati": 2,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Darungan": {
+          "laporan": 7,
+          "u": 4,
+          "p": 3,
+          "sakit": 17,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Avian Influenza (AI)",
+            "Bloat / Timpani",
+            "Bovine Ephemeral Fever (BEF)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Pare": {
+          "laporan": 5,
+          "u": 4,
+          "p": 1,
+          "sakit": 32,
+          "mati": 1,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Pelem": {
+          "laporan": 4,
+          "u": 3,
+          "p": 1,
+          "sakit": 13,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bloat / Timpani",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Sambirejo": {
+          "laporan": 4,
+          "u": 3,
+          "p": 1,
+          "sakit": 13,
+          "mati": 2,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)",
+            "Mastitis"
+          ]
+        },
+        "Sidorejo": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 5,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Tertek": {
+          "laporan": 5,
+          "u": 2,
+          "p": 3,
+          "sakit": 5,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Avian Influenza (AI)",
+            "Orf / Ecthyma Contagiosa",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350616",
+      "nama_kecamatan": "Plemahan",
+      "wilayah_puskeswan": "Puskeswan Purwoasri",
+      "total_desa": 17,
+      "desa_ada_kasus": 5,
+      "desa_nihil": 12,
+      "kasus_up": 5,
+      "laporan_u": 3,
+      "laporan_p": 2,
+      "total_sakit": 12,
+      "total_mati": 0,
+      "rincian_penyakit": {
+        "Ascariasis / Cacingan": 2,
+        "Avian Influenza (AI)": 1,
+        "Orf / Ecthyma Contagiosa": 1,
+        "Penyakit Mulut dan Kuku (PMK)": 1
+      },
+      "rincian_spesies": {
+        "Kucing": 2,
+        "Ayam Buras": 1,
+        "Kambing": 1,
+        "Sapi Potong": 1
+      },
+      "kasus_desa": {
+        "Mejono": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        },
+        "Mojoayu": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Ngino": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Payaman": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Sebet": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350609",
+      "nama_kecamatan": "Plosoklaten",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "total_desa": 15,
+      "desa_ada_kasus": 10,
+      "desa_nihil": 5,
+      "kasus_up": 27,
+      "laporan_u": 13,
+      "laporan_p": 14,
+      "total_sakit": 65,
+      "total_mati": 8,
+      "rincian_penyakit": {
+        "Lumpy Skin Disease (LSD)": 7,
+        "Penyakit Mulut dan Kuku (PMK)": 7,
+        "Mastitis": 6,
+        "Ascariasis / Cacingan": 3,
+        "Bovine Ephemeral Fever (BEF)": 3,
+        "Newcastle Disease (ND)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 17,
+        "Sapi Perah": 6,
+        "Kucing": 3,
+        "Ayam Pedaging": 1
+      },
+      "kasus_desa": {
+        "Donganti": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Gondang": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 5,
+          "mati": 1,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)",
+            "Mastitis"
+          ]
+        },
+        "Jarak": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kayunan": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Klanderan": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Ayam Pedaging",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Panjer": {
+          "laporan": 4,
+          "u": 3,
+          "p": 1,
+          "sakit": 10,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bovine Ephemeral Fever (BEF)",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Ploso Lor": {
+          "laporan": 4,
+          "u": 1,
+          "p": 3,
+          "sakit": 18,
+          "mati": 2,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Pranggang": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 4,
+          "mati": 2,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Punjul": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 9,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Sepawon": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 3,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350611",
+      "nama_kecamatan": "Puncu",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "total_desa": 8,
+      "desa_ada_kasus": 6,
+      "desa_nihil": 2,
+      "kasus_up": 18,
+      "laporan_u": 9,
+      "laporan_p": 9,
+      "total_sakit": 44,
+      "total_mati": 4,
+      "rincian_penyakit": {
+        "Mastitis": 4,
+        "Penyakit Mulut dan Kuku (PMK)": 4,
+        "Bovine Ephemeral Fever (BEF)": 3,
+        "Lumpy Skin Disease (LSD)": 3,
+        "Avian Influenza (AI)": 2,
+        "Orf / Ecthyma Contagiosa": 2
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 10,
+        "Sapi Perah": 4,
+        "Ayam Buras": 2,
+        "Kambing": 2
+      },
+      "kasus_desa": {
+        "Gadungan": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Manggis": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 11,
+          "mati": 3,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Mastitis",
+            "Orf / Ecthyma Contagiosa",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Puncu": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 9,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)",
+            "Mastitis"
+          ]
+        },
+        "Satak": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 7,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Mastitis"
+          ]
+        },
+        "Watugede": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 8,
+          "mati": 1,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Wonorejo": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Orf / Ecthyma Contagiosa",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350617",
+      "nama_kecamatan": "Purwoasri",
+      "wilayah_puskeswan": "Puskeswan Purwoasri",
+      "total_desa": 23,
+      "desa_ada_kasus": 10,
+      "desa_nihil": 13,
+      "kasus_up": 12,
+      "laporan_u": 3,
+      "laporan_p": 9,
+      "total_sakit": 47,
+      "total_mati": 3,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 5,
+        "Avian Influenza (AI)": 2,
+        "Lumpy Skin Disease (LSD)": 2,
+        "Ascariasis / Cacingan": 1,
+        "Bovine Ephemeral Fever (BEF)": 1,
+        "Mastitis": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 8,
+        "Ayam Buras": 2,
+        "Kucing": 1,
+        "Sapi Perah": 1
+      },
+      "kasus_desa": {
+        "Belor": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Blawe": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 8,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Bulu": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Dawuhan": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Dayu": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 13,
+          "mati": 1,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Jantok": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Mastitis",
+          "spesies_utama": "Sapi Perah",
+          "daftar_penyakit": [
+            "Mastitis"
+          ]
+        },
+        "Mekikis": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)"
+          ]
+        },
+        "Muneng": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 8,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Pesing": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Tugu": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350605",
+      "nama_kecamatan": "Ringinrejo",
+      "wilayah_puskeswan": "Puskeswan Kandat",
+      "total_desa": 11,
+      "desa_ada_kasus": 8,
+      "desa_nihil": 3,
+      "kasus_up": 12,
+      "laporan_u": 9,
+      "laporan_p": 3,
+      "total_sakit": 18,
+      "total_mati": 0,
+      "rincian_penyakit": {
+        "Ascariasis / Cacingan": 4,
+        "Bovine Ephemeral Fever (BEF)": 2,
+        "Lumpy Skin Disease (LSD)": 2,
+        "Mastitis": 2,
+        "Avian Influenza (AI)": 1,
+        "Bloat / Timpani": 1
+      },
+      "rincian_spesies": {
+        "Kucing": 4,
+        "Sapi Potong": 4,
+        "Sapi Perah": 2,
+        "Ayam Buras": 1,
+        "Kambing": 1
+      },
+      "kasus_desa": {
+        "Batuaji": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bloat / Timpani"
+          ]
+        },
+        "Dawung": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Deyeng": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Mastitis"
+          ]
+        },
+        "Jemekan": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Lumpy Skin Disease (LSD)"
+          ]
+        },
+        "Nambakan": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        },
+        "Sambi": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Mastitis"
+          ]
+        },
+        "Selodono": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)"
+          ]
+        },
+        "Srikaton": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350602",
+      "nama_kecamatan": "Semen",
+      "wilayah_puskeswan": "Puskeswan Tarokan",
+      "total_desa": 12,
+      "desa_ada_kasus": 8,
+      "desa_nihil": 4,
+      "kasus_up": 9,
+      "laporan_u": 4,
+      "laporan_p": 5,
+      "total_sakit": 17,
+      "total_mati": 1,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 4,
+        "Ascariasis / Cacingan": 1,
+        "Avian Influenza (AI)": 1,
+        "Mastitis": 1,
+        "Newcastle Disease (ND)": 1,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 4,
+        "Ayam Buras": 1,
+        "Ayam Pedaging": 1,
+        "Kambing": 1,
+        "Kucing": 1,
+        "Sapi Perah": 1
+      },
+      "kasus_desa": {
+        "Bobang": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Bulu": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 1,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Joho": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan"
+          ]
+        },
+        "Kanyoran": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Mastitis"
+          ]
+        },
+        "Kedak": {
+          "laporan": 1,
+          "u": 1,
+          "p": 0,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Newcastle Disease (ND)",
+          "spesies_utama": "Ayam Pedaging",
+          "daftar_penyakit": [
+            "Newcastle Disease (ND)"
+          ]
+        },
+        "Pagung": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Semen": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 2,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Titik": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 1,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350623",
+      "nama_kecamatan": "Tarokan",
+      "wilayah_puskeswan": "Puskeswan Tarokan",
+      "total_desa": 10,
+      "desa_ada_kasus": 7,
+      "desa_nihil": 3,
+      "kasus_up": 14,
+      "laporan_u": 8,
+      "laporan_p": 6,
+      "total_sakit": 50,
+      "total_mati": 3,
+      "rincian_penyakit": {
+        "Bovine Ephemeral Fever (BEF)": 3,
+        "Mastitis": 3,
+        "Penyakit Mulut dan Kuku (PMK)": 3,
+        "Avian Influenza (AI)": 2,
+        "Bloat / Timpani": 1,
+        "Lumpy Skin Disease (LSD)": 1,
+        "Orf / Ecthyma Contagiosa": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 7,
+        "Sapi Perah": 3,
+        "Ayam Buras": 2,
+        "Kambing": 2
+      },
+      "kasus_desa": {
+        "Blimbing": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 10,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Mastitis"
+          ]
+        },
+        "Cengkok": {
+          "laporan": 3,
+          "u": 2,
+          "p": 1,
+          "sakit": 8,
+          "mati": 2,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Bovine Ephemeral Fever (BEF)",
+            "Mastitis"
+          ]
+        },
+        "Jati": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 12,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Kaliboto": {
+          "laporan": 1,
+          "u": 0,
+          "p": 1,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kalirong": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Kerep": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bloat / Timpani",
+            "Mastitis"
+          ]
+        },
+        "Tarokan": {
+          "laporan": 2,
+          "u": 0,
+          "p": 2,
+          "sakit": 8,
+          "mati": 1,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        }
+      }
+    },
+    {
+      "kode_kecamatan": "350607",
+      "nama_kecamatan": "Wates",
+      "wilayah_puskeswan": "Puskeswan Kandat",
+      "total_desa": 18,
+      "desa_ada_kasus": 13,
+      "desa_nihil": 5,
+      "kasus_up": 31,
+      "laporan_u": 17,
+      "laporan_p": 14,
+      "total_sakit": 107,
+      "total_mati": 8,
+      "rincian_penyakit": {
+        "Penyakit Mulut dan Kuku (PMK)": 8,
+        "Ascariasis / Cacingan": 5,
+        "Avian Influenza (AI)": 3,
+        "Bloat / Timpani": 3,
+        "Lumpy Skin Disease (LSD)": 3,
+        "Mastitis": 3,
+        "Orf / Ecthyma Contagiosa": 3,
+        "Bovine Ephemeral Fever (BEF)": 2,
+        "Newcastle Disease (ND)": 1
+      },
+      "rincian_spesies": {
+        "Sapi Potong": 13,
+        "Kambing": 6,
+        "Kucing": 5,
+        "Ayam Buras": 3,
+        "Sapi Perah": 3,
+        "Ayam Pedaging": 1
+      },
+      "kasus_desa": {
+        "Duwet": {
+          "laporan": 3,
+          "u": 3,
+          "p": 0,
+          "sakit": 7,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Mastitis"
+          ]
+        },
+        "Gadungan": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Jajar": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 6,
+          "mati": 0,
+          "penyakit_utama": "Orf / Ecthyma Contagiosa",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        },
+        "Janti": {
+          "laporan": 3,
+          "u": 1,
+          "p": 2,
+          "sakit": 21,
+          "mati": 5,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Joho": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Pagu": {
+          "laporan": 4,
+          "u": 3,
+          "p": 1,
+          "sakit": 9,
+          "mati": 2,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Bloat / Timpani",
+            "Mastitis",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Plaosan": {
+          "laporan": 2,
+          "u": 2,
+          "p": 0,
+          "sakit": 5,
+          "mati": 0,
+          "penyakit_utama": "Bloat / Timpani",
+          "spesies_utama": "Kambing",
+          "daftar_penyakit": [
+            "Bloat / Timpani",
+            "Mastitis"
+          ]
+        },
+        "Pojok": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 12,
+          "mati": 0,
+          "penyakit_utama": "Bovine Ephemeral Fever (BEF)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Bovine Ephemeral Fever (BEF)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Segaran": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 3,
+          "mati": 0,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Newcastle Disease (ND)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Silir": {
+          "laporan": 3,
+          "u": 0,
+          "p": 3,
+          "sakit": 4,
+          "mati": 1,
+          "penyakit_utama": "Penyakit Mulut dan Kuku (PMK)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Lumpy Skin Disease (LSD)",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Tawang": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 4,
+          "mati": 0,
+          "penyakit_utama": "Avian Influenza (AI)",
+          "spesies_utama": "Ayam Buras",
+          "daftar_penyakit": [
+            "Avian Influenza (AI)",
+            "Bloat / Timpani"
+          ]
+        },
+        "Tunge": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 13,
+          "mati": 0,
+          "penyakit_utama": "Ascariasis / Cacingan",
+          "spesies_utama": "Kucing",
+          "daftar_penyakit": [
+            "Ascariasis / Cacingan",
+            "Penyakit Mulut dan Kuku (PMK)"
+          ]
+        },
+        "Wates": {
+          "laporan": 2,
+          "u": 1,
+          "p": 1,
+          "sakit": 13,
+          "mati": 0,
+          "penyakit_utama": "Lumpy Skin Disease (LSD)",
+          "spesies_utama": "Sapi Potong",
+          "daftar_penyakit": [
+            "Lumpy Skin Disease (LSD)",
+            "Orf / Ecthyma Contagiosa"
+          ]
+        }
       }
     }
   ]
