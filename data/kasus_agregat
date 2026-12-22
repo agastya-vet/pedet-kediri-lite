@@ -1,0 +1,139 @@
+{
+  "periode": "Desember 2026",
+  "satuan": "ekor / laporan",
+  "data_kecamatan": [
+    {
+      "kode_kecamatan": "350618",
+      "nama_kecamatan": "Pare",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "kasus_up": 28,
+      "rincian_up": {
+        "gangguan_pencernaan": 11,
+        "gangguan_reproduksi": 7,
+        "infeksi_saluran_nafas": 6,
+        "lainnya": 4
+      },
+      "unit_nkv": 8,
+      "populasi_ternak": {
+        "sapi_potong": 14200,
+        "sapi_perah": 1150,
+        "kambing_domba": 9800,
+        "unggas": 45000
+      }
+    },
+    {
+      "kode_kecamatan": "350612",
+      "nama_kecamatan": "Purwoasri",
+      "wilayah_puskeswan": "Puskeswan Purwoasri",
+      "kasus_up": 19,
+      "rincian_up": {
+        "gangguan_pencernaan": 8,
+        "gangguan_reproduksi": 5,
+        "infeksi_saluran_nafas": 4,
+        "lainnya": 2
+      },
+      "unit_nkv": 4,
+      "populasi_ternak": {
+        "sapi_potong": 11400,
+        "sapi_perah": 320,
+        "kambing_domba": 7600,
+        "unggas": 31000
+      }
+    },
+    {
+      "kode_kecamatan": "350616",
+      "nama_kecamatan": "Tarokan",
+      "wilayah_puskeswan": "Puskeswan Tarokan",
+      "kasus_up": 16,
+      "rincian_up": {
+        "gangguan_pencernaan": 6,
+        "gangguan_reproduksi": 4,
+        "infeksi_saluran_nafas": 4,
+        "lainnya": 2
+      },
+      "unit_nkv": 3,
+      "populasi_ternak": {
+        "sapi_potong": 9850,
+        "sapi_perah": 180,
+        "kambing_domba": 6400,
+        "unggas": 22500
+      }
+    },
+    {
+      "kode_kecamatan": "350606",
+      "nama_kecamatan": "Kandat",
+      "wilayah_puskeswan": "Puskeswan Kandat",
+      "kasus_up": 21,
+      "rincian_up": {
+        "gangguan_pencernaan": 9,
+        "gangguan_reproduksi": 6,
+        "infeksi_saluran_nafas": 3,
+        "lainnya": 3
+      },
+      "unit_nkv": 3,
+      "populasi_ternak": {
+        "sapi_potong": 12300,
+        "sapi_perah": 290,
+        "kambing_domba": 8100,
+        "unggas": 28400
+      }
+    },
+    {
+      "kode_kecamatan": "350609",
+      "nama_kecamatan": "Wates",
+      "wilayah_puskeswan": "Puskeswan Kandat",
+      "kasus_up": 24,
+      "rincian_up": {
+        "gangguan_pencernaan": 10,
+        "gangguan_reproduksi": 6,
+        "infeksi_saluran_nafas": 5,
+        "lainnya": 3
+      },
+      "unit_nkv": 5,
+      "populasi_ternak": {
+        "sapi_potong": 15600,
+        "sapi_perah": 1420,
+        "kambing_domba": 10200,
+        "unggas": 38000
+      }
+    },
+    {
+      "kode_kecamatan": "350619",
+      "nama_kecamatan": "Kepung",
+      "wilayah_puskeswan": "Puskeswan Pare",
+      "kasus_up": 22,
+      "rincian_up": {
+        "gangguan_pencernaan": 7,
+        "gangguan_reproduksi": 8,
+        "infeksi_saluran_nafas": 4,
+        "lainnya": 3
+      },
+      "unit_nkv": 2,
+      "populasi_ternak": {
+        "sapi_potong": 13900,
+        "sapi_perah": 980,
+        "kambing_domba": 8900,
+        "unggas": 19500
+      }
+    },
+    {
+      "kode_kecamatan": "350604",
+      "nama_kecamatan": "Ngadiluwih",
+      "wilayah_puskeswan": "Puskeswan Kandat",
+      "kasus_up": 18,
+      "rincian_up": {
+        "gangguan_pencernaan": 8,
+        "gangguan_reproduksi": 4,
+        "infeksi_saluran_nafas": 3,
+        "lainnya": 3
+      },
+      "unit_nkv": 1,
+      "populasi_ternak": {
+        "sapi_potong": 8700,
+        "sapi_perah": 150,
+        "kambing_domba": 5300,
+        "unggas": 16800
+      }
+    }
+  ]
+}
