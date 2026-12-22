@@ -1,1 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PEDET KEDIRI Lite — Peta Spasial Veteriner</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; }
+    #map { height: calc(100vh - 220px); min-height: 460px; }
+    .leaflet-tooltip { font-size: 12px; border-radius: 8px; padding: 6px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  </style>
+</head>
+<body class="bg-[#f6f3ec] text-stone-800">
 
+  <!-- Header -->
+  <header class="bg-[#1b4332] text-[#f6f3ec] shadow">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2">
+          <h1 id="app-title" class="text-lg font-bold tracking-tight">PEDET KEDIRI Lite</h1>
+          <span class="text-[11px] bg-amber-300 text-stone-900 font-semibold px-2 py-0.5 rounded-full">DEMO PUBLIK</span>
+        </div>
+        <p id="app-instansi" class="text-xs text-emerald-100/90">Dinas Ketahanan Pangan dan Peternakan Kabupaten Kediri</p>
+      </div>
+      <div class="flex items-center gap-2 text-xs">
+        <span id="last-update" class="bg-emerald-900/70 px-2.5 py-1 rounded-md border border-emerald-700/60">Memuat data...</span>
+        <button id="btn-reset" class="bg-[#f6f3ec] text-[#1b4332] font-semibold px-3 py-1 rounded-md hover:bg-emerald-50 transition">
+          Reset Peta
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-4 space-y-4">
+    <!-- KPI Cards -->
+    <section class="grid grid-cols-2 md:grid-cols-5 gap-3">
+      <div class="bg-white rounded-xl p-3 border border-stone-200 shadow-sm">
+        <p class="text-[11px] text-stone-500 uppercase font-medium">Total Kasus U/P</p>
+        <p id="kpi-kasus" class="text-2xl font-bold text-[#1b4332]">-</p>
+      </div>
+      <div class="bg-white rounded-xl p-3 border border-stone-200 shadow-sm">
+        <p class="text-[11px] text-stone-500 uppercase font-medium">Unit NKV</p>
+        <p id="kpi-nkv" class="text-2xl font-bold text-emerald-700">-</p>
+      </div>
+      <div class="bg-white rounded-xl p-3 border border-stone-200 shadow-sm">
+        <p class="text-[11px] text-stone-500 uppercase font-medium">Populasi Ternak</p>
+        <p id="kpi-populasi" class="text-2xl font-bold text-stone-800">-</p>
+      </div>
+      <div class="bg-white rounded-xl p-3 border border-stone-200 shadow-sm">
+        <p class="text-[11px] text-stone-500 uppercase font-medium">Puskeswan</p>
+        <p id="kpi-puskeswan" class="text-2xl font-bold text-stone-800">-</p>
+      </div>
+      <div class="bg-white rounded-xl p-3 border border-stone-200 shadow-sm col-span-2 md:col-span-1">
+        <p class="text-[11px] text-stone-500 uppercase font-medium">RPH Aktif</p>
+        <p id="kpi-rph" class="text-2xl font-bold text-stone-800">-</p>
+      </div>
+    </section>
+
+    <!-- Map + Sidebar -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <div class="lg:col-span-8 bg-white rounded-xl border border-stone-200 shadow-sm overflow-hidden relative">
+        <div id="map"></div>
+        <div id="map-status" class="hidden absolute top-3 left-1/2 -translate-x-1/2 z-[1000] bg-stone-900/85 text-white text-xs px-3 py-1.5 rounded-full">
+          Memuat batas desa...
+        </div>
+        <!-- Legend -->
+        <div class="absolute bottom-3 left-3 z-[1000] bg-white/95 backdrop-blur border border-stone-200 rounded-lg p-2.5 text-[11px] shadow">
+          <p class="font-semibold text-stone-700 mb-1">Kasus U/P per Kecamatan</p>
+          <div class="space-y-1">
+            <div class="flex items-center gap-2"><span class="w-3.5 h-3.5 rounded bg-[#991b1b] inline-block"></span> &ge; 25 kasus</div>
+            <div class="flex items-center gap-2"><span class="w-3.5 h-3.5 rounded bg-[#d97706] inline-block"></span> 20 – 24 kasus</div>
+            <div class="flex items-center gap-2"><span class="w-3.5 h-3.5 rounded bg-[#2d6a4f] inline-block"></span> 1 – 19 kasus</div>
+            <div class="flex items-center gap-2"><span class="w-3.5 h-3.5 rounded bg-[#cbd5e1] inline-block"></span> Belum ada data dummy</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detail Panel -->
+      <aside class="lg:col-span-4 bg-white rounded-xl border border-stone-200 shadow-sm p-4 flex flex-col justify-between gap-4">
+        <div id="detail-panel" class="space-y-3">
+          <div class="border-b border-stone-100 pb-2">
+            <p class="text-xs font-semibold text-emerald-800 uppercase tracking-wide">Detail Wilayah</p>
+            <h2 id="detail-nama" class="text-xl font-bold text-stone-800">Pilih Kecamatan</h2>
+            <p id="detail-puskeswan" class="text-xs text-stone-500">Klik salah satu poligon kecamatan di peta untuk melihat rincian dan memuat batas desa.</p>
+          </div>
+          <div id="detail-content" class="text-sm text-stone-600 space-y-3">
+            <p class="bg-[#f6f3ec] rounded-lg p-3 text-xs leading-relaxed">
+              Poligon <strong>desa</strong> dimuat secara <em>lazy-load</em> saat kecamatan diklik supaya halaman tetap ringan dibuka dari HP.
+            </p>
+          </div>
+        </div>
+        <p id="disclaimer-text" class="text-[11px] text-stone-500 border-t border-stone-100 pt-3 leading-relaxed"></p>
+      </aside>
+    </section>
+  </main>
+
+  <script>
+    const fmt = (n) => new Intl.NumberFormat('id-ID').format(n || 0);
+
+    const normalizeName = (str) => String(str || '')
+      .toLowerCase()
+      .replace(/^(kec\.|kecamatan|desa|kel\.|kelurahan)\s+/i, '')
+      .replace(/[^a-z0-9]/g, '');
+
+    const getProp = (props, keys) => {
+      if (!props) return '';
+      for (const k of keys) {
+        if (props[k] !== undefined && props[k] !== null && String(props[k]).trim() !== '') {
+          return String(props[k]).trim();
+        }
+      }
+      const lowerKeys = Object.keys(props);
+      for (const k of keys) {
+        const found = lowerKeys.find(lk => lk.toLowerCase() === k.toLowerCase());
+        if (found && props[found]) return String(props[found]).trim();
+      }
+      return '';
+    };
+
+    const getKecName = (props) => getProp(props, ['WADMKC', 'NAMOBJ', 'kecamatan', 'nama_kecamatan', 'KECAMATAN', 'name', 'nama', 'district']);
+    const getDesaName = (props) => getProp(props, ['WADMKD', 'NAMOBJ', 'desa', 'nama_desa', 'DESA', 'village', 'name', 'nama']);
+
+    const getColor = (kasus) => {
+      if (kasus === null || kasus === undefined) return '#cbd5e1';
+      if (kasus >= 25) return '#991b1b';
+      if (kasus >= 20) return '#d97706';
+      if (kasus >= 1) return '#2d6a4f';
+      return '#cbd5e1';
+    };
+
+    const map = L.map('map').setView([-7.848, 112.018], 10);
+    L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+      attribution: '&copy; OpenStreetMap &copy; CARTO',
+      maxZoom: 18
+    }).addTo(map);
+
+    let agregatMap = new Map();
+    let kecLayer = null;
+    let desaLayer = null;
+    let desaCache = null;
+
+    const showStatus = (show, text = 'Memuat batas desa...') => {
+      const el = document.getElementById('map-status');
+      el.textContent = text;
+      el.classList.toggle('hidden', !show);
+    };
+
+    const renderDetail = (namaKec, record, jumlahDesa = null) => {
+      document.getElementById('detail-nama').textContent = namaKec || 'Tanpa Nama';
+      if (!record) {
+        document.getElementById('detail-puskeswan').textContent = jumlahDesa !== null ? `${jumlahDesa} poligon desa ditampilkan` : 'Wilayah Kabupaten Kediri';
+        document.getElementById('detail-content').innerHTML = `
+          <div class="bg-stone-50 border border-stone-200 rounded-lg p-3 text-xs text-stone-600">
+            Data agregat dummy belum diisi untuk kecamatan ini di <code>data/kasus_agregat.json</code>.
+          </div>`;
+        return;
+      }
+
+      document.getElementById('detail-puskeswan').textContent =
+        `${record.wilayah_puskeswan}${jumlahDesa !== null ? ` • ${jumlahDesa} desa` : ''}`;
+
+      const r = record.rincian_up || {};
+      const p = record.populasi_ternak || {};
+      document.getElementById('detail-content').innerHTML = `
+        <div class="grid grid-cols-2 gap-2">
+          <div class="bg-[#f6f3ec] rounded-lg p-2.5">
+            <p class="text-[11px] text-stone-500">Kasus U/P</p>
+            <p class="text-xl font-bold text-[#1b4332]">${fmt(record.kasus_up)}</p>
+          </div>
+          <div class="bg-[#f6f3ec] rounded-lg p-2.5">
+            <p class="text-[11px] text-stone-500">Unit NKV</p>
+            <p class="text-xl font-bold text-emerald-700">${fmt(record.unit_nkv)}</p>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-semibold text-stone-700 mb-1.5">Rincian Kasus U/P</p>
+          <ul class="text-xs space-y-1 bg-stone-50 rounded-lg p-2.5 border border-stone-100">
+            <li class="flex justify-between"><span>Gangguan pencernaan</span><strong>${fmt(r.gangguan_pencernaan)}</strong></li>
+            <li class="flex justify-between"><span>Gangguan reproduksi</span><strong>${fmt(r.gangguan_reproduksi)}</strong></li>
+            <li class="flex justify-between"><span>Infeksi saluran nafas</span><strong>${fmt(r.infeksi_saluran_nafas)}</strong></li>
+            <li class="flex justify-between"><span>Lainnya</span><strong>${fmt(r.lainnya)}</strong></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs font-semibold text-stone-700 mb-1.5">Populasi Ternak (Simulasi)</p>
+          <ul class="text-xs space-y-1 bg-stone-50 rounded-lg p-2.5 border border-stone-100">
+            <li class="flex justify-between"><span>Sapi potong</span><strong>${fmt(p.sapi_potong)}</strong></li>
+            <li class="flex justify-between"><span>Sapi perah</span><strong>${fmt(p.sapi_perah)}</strong></li>
+            <li class="flex justify-between"><span>Kambing / domba</span><strong>${fmt(p.kambing_domba)}</strong></li>
+            <li class="flex justify-between"><span>Unggas</span><strong>${fmt(p.unggas)}</strong></li>
+          </ul>
+        </div>`;
+    };
+
+    const loadDesaForKecamatan = async (namaKec) => {
+      try {
+        showStatus(true, `Memuat batas desa di ${namaKec}...`);
+        if (!desaCache) {
+          const res = await fetch('data/kediri-desa.json');
+          if (!res.ok) throw new Error('File kediri-desa.json gagal dimuat');
+          desaCache = await res.json();
+        }
+        if (desaLayer) map.removeLayer(desaLayer);
+
+        const targetNorm = normalizeName(namaKec);
+        const filtered = (desaCache.features || []).filter(f => {
+          const kecProp = getKecName(f.properties);
+          return normalizeName(kecProp) === targetNorm;
+        });
+
+        if (filtered.length > 0) {
+          desaLayer = L.geoJSON({ type: 'FeatureCollection', features: filtered }, {
+            style: { color: '#1b4332', weight: 1.2, dashArray: '3 3', fillColor: '#ffffff', fillOpacity: 0.15 },
+            onEachFeature: (feature, layer) => {
+              const dName = getDesaName(feature.properties) || 'Desa';
+              layer.bindTooltip(`<strong>Desa ${dName}</strong><br/><span class="text-stone-500">Kec. ${namaKec}</span>`, { sticky: true });
+              layer.on({
+                mouseover: (e) => e.target.setStyle({ fillOpacity: 0.4, weight: 2 }),
+                mouseout: (e) => desaLayer.resetStyle(e.target)
+              });
+            }
+          }).addTo(map);
+        }
+        renderDetail(namaKec, agregatMap.get(targetNorm) || null, filtered.length);
+      } catch (err) {
+        console.warn(err);
+      } finally {
+        showStatus(false);
+      }
+    };
+
+    const init = async () => {
+      try {
+        const [metaRes, agregatRes, kecRes] = await Promise.all([
+          fetch('data/meta.json'),
+          fetch('data/kasus_agregat.json'),
+          fetch('data/kediri-kecamatan.json')
+        ]);
+
+        const meta = await metaRes.json();
+        const agregat = await agregatRes.json();
+        const kecGeo = await kecRes.json();
+
+        document.getElementById('app-title').textContent = meta.app_name || 'PEDET KEDIRI Lite';
+        document.getElementById('app-instansi').textContent = meta.instansi || '';
+        document.getElementById('last-update').textContent = `Update: ${meta.terakhir_update || '-'}`;
+        document.getElementById('disclaimer-text').textContent = meta.disclaimer || '';
+
+        const kpi = meta.ringkasan_kpi || {};
+        document.getElementById('kpi-kasus').textContent = fmt(kpi.total_kasus_up);
+        document.getElementById('kpi-nkv').textContent = fmt(kpi.total_unit_nkv);
+        document.getElementById('kpi-populasi').textContent = fmt(kpi.total_populasi_ternak);
+        document.getElementById('kpi-puskeswan').textContent = fmt(kpi.jumlah_puskeswan);
+        document.getElementById('kpi-rph').textContent = fmt(kpi.jumlah_rph);
+
+        (agregat.data_kecamatan || []).forEach(item => {
+          agregatMap.set(normalizeName(item.nama_kecamatan), item);
+        });
+
+        kecLayer = L.geoJSON(kecGeo, {
+          style: (feature) => {
+            const name = getKecName(feature.properties);
+            const rec = agregatMap.get(normalizeName(name));
+            return {
+              fillColor: getColor(rec ? rec.kasus_up : null),
+              weight: 1.5,
+              opacity: 1,
+              color: '#ffffff',
+              fillOpacity: 0.72
+            };
+          },
+          onEachFeature: (feature, layer) => {
+            const name = getKecName(feature.properties) || 'Kecamatan';
+            const rec = agregatMap.get(normalizeName(name));
+            const label = rec
+              ? `<strong>Kec. ${name}</strong><br/>Kasus U/P: <b>${rec.kasus_up}</b> • NKV: <b>${rec.unit_nkv}</b>`
+              : `<strong>Kec. ${name}</strong><br/><span class="text-stone-500">Belum ada data dummy</span>`;
+
+            layer.bindTooltip(label, { sticky: true });
+            layer.on({
+              mouseover: (e) => e.target.setStyle({ weight: 2.5, color: '#1b4332', fillOpacity: 0.88 }),
+              mouseout: (e) => kecLayer.resetStyle(e.target),
+              click: (e) => {
+                map.fitBounds(e.target.getBounds(), { padding: [24, 24] });
+                loadDesaForKecamatan(name);
+              }
+            });
+          }
+        }).addTo(map);
+
+        map.fitBounds(kecLayer.getBounds(), { padding: [16, 16] });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+          if (desaLayer) { map.removeLayer(desaLayer); desaLayer = null; }
+          map.fitBounds(kecLayer.getBounds(), { padding: [16, 16] });
+          document.getElementById('detail-nama').textContent = 'Pilih Kecamatan';
+          document.getElementById('detail-puskeswan').textContent = 'Klik salah satu poligon kecamatan di peta untuk melihat rincian dan memuat batas desa.';
+          document.getElementById('detail-content').innerHTML = `
+            <p class="bg-[#f6f3ec] rounded-lg p-3 text-xs leading-relaxed">
+              Poligon <strong>desa</strong> dimuat secara <em>lazy-load</em> saat kecamatan diklik supaya halaman tetap ringan dibuka dari HP.
+            </p>`;
+        });
+      } catch (err) {
+        console.error(err);
+        document.getElementById('last-update').textContent = 'Gagal memuat JSON';
+        alert('Ada file di folder data/ yang gagal dimuat. Pastikan nama file sudah sesuai dan dibuka lewat GitHub Pages.');
+      }
+    };
+
+    init();
+  </script>
+</body>
+</html>
