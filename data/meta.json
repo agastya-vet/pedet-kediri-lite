@@ -1,11 +1,11 @@
 {
   "app_name": "PEDET KEDIRI Lite",
-  "instansi": "Dinas Ketahanan Pangan dan Peternakan Kabupaten Kediri",
+  "instansi": "Dinas Ketahanan Peternakan dan Pangan Kabupaten Las Vegas",
   "mode": "demo_publik",
   "versi_data": "2026-12-22-v3",
   "terakhir_update": "22 Desember 2026",
   "sumber_data": "dummy_kasus_pedet_kediri_2026-v2.csv (dipetakan ke nama desa asli kediri-desa.json)",
-  "disclaimer": "Data yang ditampilkan adalah data dummy (agregat simulasi) selaras format iSIKHNAS menggunakan nama desa asli dari kediri-desa.json untuk keperluan demo publik dan tidak memuat data peternak/PII.",
+  "disclaimer": "Data yang ditampilkan adalah data dummy (agregat simulasi).",
   "ringkasan_kpi": {
     "total_kasus_up": 350,
     "total_u": 180,
